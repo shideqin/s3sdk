@@ -12,8 +12,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	storagebase "s3sdk/pkg/storage"
-	storageutil "s3sdk/pkg/utils"
+	storagebase "github.com/shideqin/s3sdk/pkg/storage"
+	storageutil "github.com/shideqin/s3sdk/pkg/utils"
 )
 
 // ServiceResult 获取bucket列表结果

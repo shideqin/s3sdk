@@ -3,9 +3,9 @@ package main
 import (
 	"fmt"
 
-	v2 "s3sdk/pkg/client/v2"
-	v4 "s3sdk/pkg/client/v4"
-	storage "s3sdk/pkg/storage"
+	v2 "github.com/shideqin/s3sdk/pkg/client/v2"
+	v4 "github.com/shideqin/s3sdk/pkg/client/v4"
+	storage "github.com/shideqin/s3sdk/pkg/storage"
 )
 
 func main() {

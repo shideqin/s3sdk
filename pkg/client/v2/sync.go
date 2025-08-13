@@ -11,8 +11,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	storagebase "s3sdk/pkg/storage"
-	storageutil "s3sdk/pkg/utils"
+	storagebase "github.com/shideqin/s3sdk/pkg/storage"
+	storageutil "github.com/shideqin/s3sdk/pkg/utils"
 )
 
 // SyncLargeFile 分块同步文件

@@ -6,7 +6,7 @@ import (
 	"sort"
 	"strings"
 
-	storageutil "s3sdk/pkg/utils"
+	storageutil "github.com/shideqin/s3sdk/pkg/utils"
 )
 
 func (c *Client) sign(method string, headers map[string]string, bucket, object string) string {
